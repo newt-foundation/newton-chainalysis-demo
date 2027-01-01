@@ -10,9 +10,9 @@ default allow := false
 to_address := lower(input.to)
 
 # From Policy Data
-api_call_status := data.data.status
-checked_address := lower(data.data.address)
-is_sanctioned := data.data.sanctioned
+api_call_status := data.wasm.status
+checked_address := lower(data.wasm.address)
+is_sanctioned := data.wasm.sanctioned
 
 # Allow the action if the \`to\` address is not sanctioned
 allow if {
